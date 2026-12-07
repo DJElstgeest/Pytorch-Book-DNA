@@ -1,0 +1,1168 @@
+{
+  "generated_at": "2026-12-07T20:45:39Z",
+  "selection_metric": "validation macro-F1",
+  "deployed_model": "mlp_1layer_128_lr1e-3",
+  "best_overall_on_validation": "embedding_logreg",
+  "results": [
+    {
+      "name": "tfidf_logreg",
+      "family": "classical",
+      "features": "TF-IDF word 1-2 grams (15547 features)",
+      "selected": {
+        "c": 1.0,
+        "threshold": 0.41,
+        "val_macro_f1": 0.5484
+      },
+      "val": {
+        "threshold": 0.41,
+        "n_examples": 121,
+        "n_true_labels": 180,
+        "n_predicted_labels": 300,
+        "micro": {
+          "precision": 0.44,
+          "recall": 0.7333,
+          "f1": 0.55
+        },
+        "macro": {
+          "precision": 0.4691,
+          "recall": 0.6927,
+          "f1": 0.5484
+        },
+        "weighted_f1": 0.5487,
+        "exact_match": 0.0744,
+        "hamming_loss": 0.2231,
+        "macro_average_precision": 0.5672,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.4051,
+            "recall": 0.9143,
+            "f1": 0.5614,
+            "average_precision": 0.6544,
+            "predicted_positive": 79
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.3974,
+            "recall": 0.8378,
+            "f1": 0.5391,
+            "average_precision": 0.6954,
+            "predicted_positive": 78
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.5238,
+            "recall": 0.6471,
+            "f1": 0.5789,
+            "average_precision": 0.5528,
+            "predicted_positive": 21
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.4375,
+            "recall": 0.6364,
+            "f1": 0.5185,
+            "average_precision": 0.5945,
+            "predicted_positive": 32
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.5294,
+            "recall": 0.5,
+            "f1": 0.5143,
+            "average_precision": 0.3484,
+            "predicted_positive": 17
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.4595,
+            "recall": 0.8095,
+            "f1": 0.5862,
+            "average_precision": 0.4574,
+            "predicted_positive": 37
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.5,
+            "recall": 0.5714,
+            "f1": 0.5333,
+            "average_precision": 0.5248,
+            "predicted_positive": 16
+          },
+          "adventure": {
+            "support": 16,
+            "precision": 0.5,
+            "recall": 0.625,
+            "f1": 0.5556,
+            "average_precision": 0.7099,
+            "predicted_positive": 20
+          }
+        }
+      },
+      "test": {
+        "threshold": 0.41,
+        "n_examples": 126,
+        "n_true_labels": 179,
+        "n_predicted_labels": 328,
+        "micro": {
+          "precision": 0.4177,
+          "recall": 0.7654,
+          "f1": 0.5404
+        },
+        "macro": {
+          "precision": 0.4294,
+          "recall": 0.7078,
+          "f1": 0.5246
+        },
+        "weighted_f1": 0.5371,
+        "exact_match": 0.0794,
+        "hamming_loss": 0.2312,
+        "macro_average_precision": 0.5478,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.3793,
+            "recall": 0.9429,
+            "f1": 0.541,
+            "average_precision": 0.5375,
+            "predicted_positive": 87
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.4337,
+            "recall": 0.973,
+            "f1": 0.6,
+            "average_precision": 0.7348,
+            "predicted_positive": 83
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.4,
+            "recall": 0.5882,
+            "f1": 0.4762,
+            "average_precision": 0.4459,
+            "predicted_positive": 25
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.5152,
+            "recall": 0.7727,
+            "f1": 0.6182,
+            "average_precision": 0.7283,
+            "predicted_positive": 33
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "average_precision": 0.6266,
+            "predicted_positive": 18
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.3571,
+            "recall": 0.7143,
+            "f1": 0.4762,
+            "average_precision": 0.383,
+            "predicted_positive": 42
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.4,
+            "recall": 0.5714,
+            "f1": 0.4706,
+            "average_precision": 0.3753,
+            "predicted_positive": 20
+          },
+          "adventure": {
+            "support": 15,
+            "precision": 0.45,
+            "recall": 0.6,
+            "f1": 0.5143,
+            "average_precision": 0.5507,
+            "predicted_positive": 20
+          }
+        }
+      },
+      "elapsed_seconds": 1.67,
+      "trainable_parameters": null
+    },
+    {
+      "name": "embedding_logreg",
+      "family": "classical",
+      "features": "frozen MiniLM embeddings (384 dims)",
+      "selected": {
+        "c": 0.3,
+        "threshold": 0.55,
+        "val_macro_f1": 0.5515
+      },
+      "val": {
+        "threshold": 0.55,
+        "n_examples": 121,
+        "n_true_labels": 180,
+        "n_predicted_labels": 198,
+        "micro": {
+          "precision": 0.5455,
+          "recall": 0.6,
+          "f1": 0.5714
+        },
+        "macro": {
+          "precision": 0.5263,
+          "recall": 0.5905,
+          "f1": 0.5515
+        },
+        "weighted_f1": 0.5775,
+        "exact_match": 0.2479,
+        "hamming_loss": 0.1674,
+        "macro_average_precision": 0.5652,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.7931,
+            "recall": 0.6571,
+            "f1": 0.7188,
+            "average_precision": 0.8096,
+            "predicted_positive": 29
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.6316,
+            "recall": 0.6486,
+            "f1": 0.64,
+            "average_precision": 0.7334,
+            "predicted_positive": 38
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.381,
+            "recall": 0.4706,
+            "f1": 0.4211,
+            "average_precision": 0.4344,
+            "predicted_positive": 21
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.5217,
+            "recall": 0.5455,
+            "f1": 0.5333,
+            "average_precision": 0.5787,
+            "predicted_positive": 23
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.4737,
+            "recall": 0.5,
+            "f1": 0.4865,
+            "average_precision": 0.588,
+            "predicted_positive": 19
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.5,
+            "recall": 0.5714,
+            "f1": 0.5333,
+            "average_precision": 0.4187,
+            "predicted_positive": 24
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.4091,
+            "recall": 0.6429,
+            "f1": 0.5,
+            "average_precision": 0.331,
+            "predicted_positive": 22
+          },
+          "adventure": {
+            "support": 16,
+            "precision": 0.5,
+            "recall": 0.6875,
+            "f1": 0.5789,
+            "average_precision": 0.6279,
+            "predicted_positive": 22
+          }
+        }
+      },
+      "test": {
+        "threshold": 0.55,
+        "n_examples": 126,
+        "n_true_labels": 179,
+        "n_predicted_labels": 197,
+        "micro": {
+          "precision": 0.5482,
+          "recall": 0.6034,
+          "f1": 0.5745
+        },
+        "macro": {
+          "precision": 0.5312,
+          "recall": 0.5978,
+          "f1": 0.5578
+        },
+        "weighted_f1": 0.5776,
+        "exact_match": 0.2302,
+        "hamming_loss": 0.1587,
+        "macro_average_precision": 0.5904,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.6429,
+            "recall": 0.5143,
+            "f1": 0.5714,
+            "average_precision": 0.5616,
+            "predicted_positive": 28
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.7027,
+            "recall": 0.7027,
+            "f1": 0.7027,
+            "average_precision": 0.8167,
+            "predicted_positive": 37
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.5,
+            "recall": 0.7059,
+            "f1": 0.5854,
+            "average_precision": 0.593,
+            "predicted_positive": 24
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.5,
+            "recall": 0.5909,
+            "f1": 0.5417,
+            "average_precision": 0.5675,
+            "predicted_positive": 26
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.6111,
+            "recall": 0.6111,
+            "f1": 0.6111,
+            "average_precision": 0.7023,
+            "predicted_positive": 18
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.4815,
+            "recall": 0.619,
+            "f1": 0.5417,
+            "average_precision": 0.5692,
+            "predicted_positive": 27
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.4,
+            "recall": 0.5714,
+            "f1": 0.4706,
+            "average_precision": 0.4213,
+            "predicted_positive": 20
+          },
+          "adventure": {
+            "support": 15,
+            "precision": 0.4118,
+            "recall": 0.4667,
+            "f1": 0.4375,
+            "average_precision": 0.4914,
+            "predicted_positive": 17
+          }
+        }
+      },
+      "elapsed_seconds": 0.63,
+      "trainable_parameters": 3072
+    },
+    {
+      "name": "mlp_1layer_128_lr1e-3",
+      "family": "pytorch_mlp",
+      "features": "frozen MiniLM embeddings (384 dims) -> MLP (128,)",
+      "selected": {
+        "threshold": 0.58,
+        "val_macro_f1": 0.5485,
+        "lr": 0.001,
+        "dropout": 0.3,
+        "hidden_dims": [
+          128
+        ]
+      },
+      "val": {
+        "threshold": 0.58,
+        "n_examples": 121,
+        "n_true_labels": 180,
+        "n_predicted_labels": 214,
+        "micro": {
+          "precision": 0.5234,
+          "recall": 0.6222,
+          "f1": 0.5685
+        },
+        "macro": {
+          "precision": 0.5052,
+          "recall": 0.6141,
+          "f1": 0.5485
+        },
+        "weighted_f1": 0.5759,
+        "exact_match": 0.2479,
+        "hamming_loss": 0.1756,
+        "macro_average_precision": 0.5644,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.7419,
+            "recall": 0.6571,
+            "f1": 0.697,
+            "average_precision": 0.8006,
+            "predicted_positive": 31
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.6486,
+            "recall": 0.6486,
+            "f1": 0.6486,
+            "average_precision": 0.72,
+            "predicted_positive": 37
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.381,
+            "recall": 0.4706,
+            "f1": 0.4211,
+            "average_precision": 0.3503,
+            "predicted_positive": 21
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.4286,
+            "recall": 0.5455,
+            "f1": 0.48,
+            "average_precision": 0.5866,
+            "predicted_positive": 28
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.4762,
+            "recall": 0.5556,
+            "f1": 0.5128,
+            "average_precision": 0.6102,
+            "predicted_positive": 21
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.5556,
+            "recall": 0.7143,
+            "f1": 0.625,
+            "average_precision": 0.4259,
+            "predicted_positive": 27
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.3478,
+            "recall": 0.5714,
+            "f1": 0.4324,
+            "average_precision": 0.3418,
+            "predicted_positive": 23
+          },
+          "adventure": {
+            "support": 16,
+            "precision": 0.4615,
+            "recall": 0.75,
+            "f1": 0.5714,
+            "average_precision": 0.6798,
+            "predicted_positive": 26
+          }
+        }
+      },
+      "test": {
+        "threshold": 0.58,
+        "n_examples": 126,
+        "n_true_labels": 179,
+        "n_predicted_labels": 206,
+        "micro": {
+          "precision": 0.5097,
+          "recall": 0.5866,
+          "f1": 0.5455
+        },
+        "macro": {
+          "precision": 0.4951,
+          "recall": 0.5849,
+          "f1": 0.5289
+        },
+        "weighted_f1": 0.5522,
+        "exact_match": 0.2063,
+        "hamming_loss": 0.1736,
+        "macro_average_precision": 0.5718,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.6538,
+            "recall": 0.4857,
+            "f1": 0.5574,
+            "average_precision": 0.5299,
+            "predicted_positive": 26
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.7143,
+            "recall": 0.6757,
+            "f1": 0.6944,
+            "average_precision": 0.791,
+            "predicted_positive": 35
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.5217,
+            "recall": 0.7059,
+            "f1": 0.6,
+            "average_precision": 0.6697,
+            "predicted_positive": 23
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.4333,
+            "recall": 0.5909,
+            "f1": 0.5,
+            "average_precision": 0.548,
+            "predicted_positive": 30
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.4783,
+            "recall": 0.6111,
+            "f1": 0.5366,
+            "average_precision": 0.7143,
+            "predicted_positive": 23
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.4615,
+            "recall": 0.5714,
+            "f1": 0.5106,
+            "average_precision": 0.4997,
+            "predicted_positive": 26
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.3478,
+            "recall": 0.5714,
+            "f1": 0.4324,
+            "average_precision": 0.4048,
+            "predicted_positive": 23
+          },
+          "adventure": {
+            "support": 15,
+            "precision": 0.35,
+            "recall": 0.4667,
+            "f1": 0.4,
+            "average_precision": 0.4174,
+            "predicted_positive": 20
+          }
+        }
+      },
+      "elapsed_seconds": 2.24,
+      "trainable_parameters": 50312,
+      "training": {
+        "best_epoch": 15,
+        "best_val_macro_f1_at_0.5": 0.541,
+        "stopped_early": true,
+        "epochs_run": 40,
+        "runtime_seconds": 1.16,
+        "checkpoint": "models/runs/mlp_1layer_128_lr1e-3.pt",
+        "history": "reports/runs/mlp_1layer_128_lr1e-3.json"
+      }
+    },
+    {
+      "name": "mlp_2layer_256-128_lr1e-3",
+      "family": "pytorch_mlp",
+      "features": "frozen MiniLM embeddings (384 dims) -> MLP (256, 128)",
+      "selected": {
+        "threshold": 0.57,
+        "val_macro_f1": 0.5311,
+        "lr": 0.001,
+        "dropout": 0.3,
+        "hidden_dims": [
+          256,
+          128
+        ]
+      },
+      "val": {
+        "threshold": 0.57,
+        "n_examples": 121,
+        "n_true_labels": 180,
+        "n_predicted_labels": 217,
+        "micro": {
+          "precision": 0.4977,
+          "recall": 0.6,
+          "f1": 0.5441
+        },
+        "macro": {
+          "precision": 0.4942,
+          "recall": 0.5924,
+          "f1": 0.5311
+        },
+        "weighted_f1": 0.547,
+        "exact_match": 0.157,
+        "hamming_loss": 0.187,
+        "macro_average_precision": 0.5394,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.5581,
+            "recall": 0.6857,
+            "f1": 0.6154,
+            "average_precision": 0.7269,
+            "predicted_positive": 43
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.5526,
+            "recall": 0.5676,
+            "f1": 0.56,
+            "average_precision": 0.651,
+            "predicted_positive": 38
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.35,
+            "recall": 0.4118,
+            "f1": 0.3784,
+            "average_precision": 0.3642,
+            "predicted_positive": 20
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.7059,
+            "recall": 0.5455,
+            "f1": 0.6154,
+            "average_precision": 0.611,
+            "predicted_positive": 17
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.4762,
+            "recall": 0.5556,
+            "f1": 0.5128,
+            "average_precision": 0.5302,
+            "predicted_positive": 21
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.5,
+            "recall": 0.7143,
+            "f1": 0.5882,
+            "average_precision": 0.4105,
+            "predicted_positive": 30
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.4444,
+            "recall": 0.5714,
+            "f1": 0.5,
+            "average_precision": 0.3599,
+            "predicted_positive": 18
+          },
+          "adventure": {
+            "support": 16,
+            "precision": 0.3667,
+            "recall": 0.6875,
+            "f1": 0.4783,
+            "average_precision": 0.6614,
+            "predicted_positive": 30
+          }
+        }
+      },
+      "test": {
+        "threshold": 0.57,
+        "n_examples": 126,
+        "n_true_labels": 179,
+        "n_predicted_labels": 231,
+        "micro": {
+          "precision": 0.4762,
+          "recall": 0.6145,
+          "f1": 0.5366
+        },
+        "macro": {
+          "precision": 0.4714,
+          "recall": 0.6227,
+          "f1": 0.5296
+        },
+        "weighted_f1": 0.5402,
+        "exact_match": 0.119,
+        "hamming_loss": 0.1885,
+        "macro_average_precision": 0.5692,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.5143,
+            "recall": 0.5143,
+            "f1": 0.5143,
+            "average_precision": 0.5182,
+            "predicted_positive": 35
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.5952,
+            "recall": 0.6757,
+            "f1": 0.6329,
+            "average_precision": 0.7604,
+            "predicted_positive": 42
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.44,
+            "recall": 0.6471,
+            "f1": 0.5238,
+            "average_precision": 0.6063,
+            "predicted_positive": 25
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.5,
+            "recall": 0.5909,
+            "f1": 0.5417,
+            "average_precision": 0.5178,
+            "predicted_positive": 26
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.5789,
+            "recall": 0.6111,
+            "f1": 0.5946,
+            "average_precision": 0.7293,
+            "predicted_positive": 19
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.3871,
+            "recall": 0.5714,
+            "f1": 0.4615,
+            "average_precision": 0.5114,
+            "predicted_positive": 31
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.381,
+            "recall": 0.5714,
+            "f1": 0.4571,
+            "average_precision": 0.4947,
+            "predicted_positive": 21
+          },
+          "adventure": {
+            "support": 15,
+            "precision": 0.375,
+            "recall": 0.8,
+            "f1": 0.5106,
+            "average_precision": 0.4152,
+            "predicted_positive": 32
+          }
+        }
+      },
+      "elapsed_seconds": 1.78,
+      "trainable_parameters": 132488,
+      "training": {
+        "best_epoch": 16,
+        "best_val_macro_f1_at_0.5": 0.527,
+        "stopped_early": true,
+        "epochs_run": 41,
+        "runtime_seconds": 1.43,
+        "checkpoint": "models/runs/mlp_2layer_256-128_lr1e-3.pt",
+        "history": "reports/runs/mlp_2layer_256-128_lr1e-3.json"
+      }
+    },
+    {
+      "name": "mlp_2layer_256-128_lr3e-4",
+      "family": "pytorch_mlp",
+      "features": "frozen MiniLM embeddings (384 dims) -> MLP (256, 128)",
+      "selected": {
+        "threshold": 0.56,
+        "val_macro_f1": 0.5404,
+        "lr": 0.0003,
+        "dropout": 0.3,
+        "hidden_dims": [
+          256,
+          128
+        ]
+      },
+      "val": {
+        "threshold": 0.56,
+        "n_examples": 121,
+        "n_true_labels": 180,
+        "n_predicted_labels": 231,
+        "micro": {
+          "precision": 0.4935,
+          "recall": 0.6333,
+          "f1": 0.5547
+        },
+        "macro": {
+          "precision": 0.4776,
+          "recall": 0.6297,
+          "f1": 0.5404
+        },
+        "weighted_f1": 0.5558,
+        "exact_match": 0.1653,
+        "hamming_loss": 0.189,
+        "macro_average_precision": 0.5462,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.6154,
+            "recall": 0.6857,
+            "f1": 0.6486,
+            "average_precision": 0.7281,
+            "predicted_positive": 39
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.5238,
+            "recall": 0.5946,
+            "f1": 0.557,
+            "average_precision": 0.658,
+            "predicted_positive": 42
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.3182,
+            "recall": 0.4118,
+            "f1": 0.359,
+            "average_precision": 0.3496,
+            "predicted_positive": 22
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.5,
+            "recall": 0.6364,
+            "f1": 0.56,
+            "average_precision": 0.6032,
+            "predicted_positive": 28
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.4583,
+            "recall": 0.6111,
+            "f1": 0.5238,
+            "average_precision": 0.569,
+            "predicted_positive": 24
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.5357,
+            "recall": 0.7143,
+            "f1": 0.6122,
+            "average_precision": 0.4392,
+            "predicted_positive": 28
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.4211,
+            "recall": 0.5714,
+            "f1": 0.4848,
+            "average_precision": 0.3523,
+            "predicted_positive": 19
+          },
+          "adventure": {
+            "support": 16,
+            "precision": 0.4483,
+            "recall": 0.8125,
+            "f1": 0.5778,
+            "average_precision": 0.6703,
+            "predicted_positive": 29
+          }
+        }
+      },
+      "test": {
+        "threshold": 0.56,
+        "n_examples": 126,
+        "n_true_labels": 179,
+        "n_predicted_labels": 237,
+        "micro": {
+          "precision": 0.4768,
+          "recall": 0.6313,
+          "f1": 0.5433
+        },
+        "macro": {
+          "precision": 0.4645,
+          "recall": 0.6311,
+          "f1": 0.5303
+        },
+        "weighted_f1": 0.5467,
+        "exact_match": 0.1111,
+        "hamming_loss": 0.1885,
+        "macro_average_precision": 0.5659,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.5625,
+            "recall": 0.5143,
+            "f1": 0.5373,
+            "average_precision": 0.5259,
+            "predicted_positive": 32
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.6,
+            "recall": 0.7297,
+            "f1": 0.6585,
+            "average_precision": 0.7611,
+            "predicted_positive": 45
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.5,
+            "recall": 0.7059,
+            "f1": 0.5854,
+            "average_precision": 0.6253,
+            "predicted_positive": 24
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.4167,
+            "recall": 0.6818,
+            "f1": 0.5172,
+            "average_precision": 0.4962,
+            "predicted_positive": 36
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.52,
+            "recall": 0.7222,
+            "f1": 0.6047,
+            "average_precision": 0.7131,
+            "predicted_positive": 25
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.4231,
+            "recall": 0.5238,
+            "f1": 0.4681,
+            "average_precision": 0.5164,
+            "predicted_positive": 26
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.3478,
+            "recall": 0.5714,
+            "f1": 0.4324,
+            "average_precision": 0.4804,
+            "predicted_positive": 23
+          },
+          "adventure": {
+            "support": 15,
+            "precision": 0.3462,
+            "recall": 0.6,
+            "f1": 0.439,
+            "average_precision": 0.4092,
+            "predicted_positive": 26
+          }
+        }
+      },
+      "elapsed_seconds": 3.07,
+      "trainable_parameters": 132488,
+      "training": {
+        "best_epoch": 43,
+        "best_val_macro_f1_at_0.5": 0.5225,
+        "stopped_early": true,
+        "epochs_run": 68,
+        "runtime_seconds": 2.51,
+        "checkpoint": "models/runs/mlp_2layer_256-128_lr3e-4.pt",
+        "history": "reports/runs/mlp_2layer_256-128_lr3e-4.json"
+      }
+    },
+    {
+      "name": "mlp_2layer_512-256_lr1e-3",
+      "family": "pytorch_mlp",
+      "features": "frozen MiniLM embeddings (384 dims) -> MLP (512, 256)",
+      "selected": {
+        "threshold": 0.55,
+        "val_macro_f1": 0.5482,
+        "lr": 0.001,
+        "dropout": 0.35,
+        "hidden_dims": [
+          512,
+          256
+        ]
+      },
+      "val": {
+        "threshold": 0.55,
+        "n_examples": 121,
+        "n_true_labels": 180,
+        "n_predicted_labels": 242,
+        "micro": {
+          "precision": 0.4959,
+          "recall": 0.6667,
+          "f1": 0.5687
+        },
+        "macro": {
+          "precision": 0.4804,
+          "recall": 0.6463,
+          "f1": 0.5482
+        },
+        "weighted_f1": 0.5691,
+        "exact_match": 0.157,
+        "hamming_loss": 0.188,
+        "macro_average_precision": 0.5506,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.6047,
+            "recall": 0.7429,
+            "f1": 0.6667,
+            "average_precision": 0.7735,
+            "predicted_positive": 43
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.5185,
+            "recall": 0.7568,
+            "f1": 0.6154,
+            "average_precision": 0.6571,
+            "predicted_positive": 54
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.3889,
+            "recall": 0.4118,
+            "f1": 0.4,
+            "average_precision": 0.3665,
+            "predicted_positive": 18
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.5185,
+            "recall": 0.6364,
+            "f1": 0.5714,
+            "average_precision": 0.624,
+            "predicted_positive": 27
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.3793,
+            "recall": 0.6111,
+            "f1": 0.4681,
+            "average_precision": 0.6035,
+            "predicted_positive": 29
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.5417,
+            "recall": 0.619,
+            "f1": 0.5778,
+            "average_precision": 0.4023,
+            "predicted_positive": 24
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.3913,
+            "recall": 0.6429,
+            "f1": 0.4865,
+            "average_precision": 0.3529,
+            "predicted_positive": 23
+          },
+          "adventure": {
+            "support": 16,
+            "precision": 0.5,
+            "recall": 0.75,
+            "f1": 0.6,
+            "average_precision": 0.6254,
+            "predicted_positive": 24
+          }
+        }
+      },
+      "test": {
+        "threshold": 0.55,
+        "n_examples": 126,
+        "n_true_labels": 179,
+        "n_predicted_labels": 235,
+        "micro": {
+          "precision": 0.4809,
+          "recall": 0.6313,
+          "f1": 0.5459
+        },
+        "macro": {
+          "precision": 0.4695,
+          "recall": 0.6205,
+          "f1": 0.5292
+        },
+        "weighted_f1": 0.5428,
+        "exact_match": 0.1508,
+        "hamming_loss": 0.1865,
+        "macro_average_precision": 0.579,
+        "per_label": {
+          "fantasy": {
+            "support": 35,
+            "precision": 0.5294,
+            "recall": 0.5143,
+            "f1": 0.5217,
+            "average_precision": 0.542,
+            "predicted_positive": 34
+          },
+          "science_fiction": {
+            "support": 37,
+            "precision": 0.5263,
+            "recall": 0.8108,
+            "f1": 0.6383,
+            "average_precision": 0.7746,
+            "predicted_positive": 57
+          },
+          "romance": {
+            "support": 17,
+            "precision": 0.55,
+            "recall": 0.6471,
+            "f1": 0.5946,
+            "average_precision": 0.6048,
+            "predicted_positive": 20
+          },
+          "mystery_crime": {
+            "support": 22,
+            "precision": 0.4375,
+            "recall": 0.6364,
+            "f1": 0.5185,
+            "average_precision": 0.5281,
+            "predicted_positive": 32
+          },
+          "horror": {
+            "support": 18,
+            "precision": 0.5926,
+            "recall": 0.8889,
+            "f1": 0.7111,
+            "average_precision": 0.7523,
+            "predicted_positive": 27
+          },
+          "historical": {
+            "support": 21,
+            "precision": 0.45,
+            "recall": 0.4286,
+            "f1": 0.439,
+            "average_precision": 0.4912,
+            "predicted_positive": 20
+          },
+          "dystopian": {
+            "support": 14,
+            "precision": 0.32,
+            "recall": 0.5714,
+            "f1": 0.4103,
+            "average_precision": 0.4872,
+            "predicted_positive": 25
+          },
+          "adventure": {
+            "support": 15,
+            "precision": 0.35,
+            "recall": 0.4667,
+            "f1": 0.4,
+            "average_precision": 0.452,
+            "predicted_positive": 20
+          }
+        }
+      },
+      "elapsed_seconds": 2.05,
+      "trainable_parameters": 330504,
+      "training": {
+        "best_epoch": 10,
+        "best_val_macro_f1_at_0.5": 0.541,
+        "stopped_early": true,
+        "epochs_run": 35,
+        "runtime_seconds": 1.68,
+        "checkpoint": "models/runs/mlp_2layer_512-256_lr1e-3.pt",
+        "history": "reports/runs/mlp_2layer_512-256_lr1e-3.json"
+      }
+    }
+  ],
+  "total_runtime_seconds": 11.65
+}

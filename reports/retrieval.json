@@ -1,0 +1,153 @@
+{
+  "k_values": [
+    5,
+    10
+  ],
+  "queries": 126,
+  "modes": {
+    "semantic": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.5603,
+        "mean_jaccard": 0.3682,
+        "label_coverage": 0.9081,
+        "serendipity": 0.6206
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.5325,
+        "mean_jaccard": 0.3432,
+        "label_coverage": 0.9795,
+        "serendipity": 0.6413
+      }
+    },
+    "semantic_centered": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.5794,
+        "mean_jaccard": 0.3858,
+        "label_coverage": 0.8975,
+        "serendipity": 0.6079
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.546,
+        "mean_jaccard": 0.3518,
+        "label_coverage": 0.9517,
+        "serendipity": 0.6405
+      }
+    },
+    "dna": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.554,
+        "mean_jaccard": 0.3591,
+        "label_coverage": 0.7586,
+        "serendipity": 0.6365
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.5524,
+        "mean_jaccard": 0.3528,
+        "label_coverage": 0.9021,
+        "serendipity": 0.6444
+      }
+    },
+    "dna_centered": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.5905,
+        "mean_jaccard": 0.3938,
+        "label_coverage": 0.7956,
+        "serendipity": 0.5937
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.5635,
+        "mean_jaccard": 0.3665,
+        "label_coverage": 0.8862,
+        "serendipity": 0.619
+      }
+    },
+    "label_probs": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.5413,
+        "mean_jaccard": 0.3485,
+        "label_coverage": 0.7851,
+        "serendipity": 0.6349
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.527,
+        "mean_jaccard": 0.3328,
+        "label_coverage": 0.8823,
+        "serendipity": 0.6587
+      }
+    },
+    "hybrid_50_50": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.6032,
+        "mean_jaccard": 0.4091,
+        "label_coverage": 0.8896,
+        "serendipity": 0.581
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.5722,
+        "mean_jaccard": 0.3725,
+        "label_coverage": 0.9636,
+        "serendipity": 0.619
+      }
+    },
+    "hybrid_75_25": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.5857,
+        "mean_jaccard": 0.3932,
+        "label_coverage": 0.8896,
+        "serendipity": 0.6
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.5675,
+        "mean_jaccard": 0.3732,
+        "label_coverage": 0.9795,
+        "serendipity": 0.6151
+      }
+    },
+    "hybrid_centered": {
+      "5": {
+        "k": 5,
+        "queries": 126,
+        "label_agreement": 0.6095,
+        "mean_jaccard": 0.4135,
+        "label_coverage": 0.8657,
+        "serendipity": 0.573
+      },
+      "10": {
+        "k": 10,
+        "queries": 126,
+        "label_agreement": 0.5929,
+        "mean_jaccard": 0.3913,
+        "label_coverage": 0.9372,
+        "serendipity": 0.6016
+      }
+    }
+  }
+}
