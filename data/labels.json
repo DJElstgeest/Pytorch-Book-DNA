@@ -1,0 +1,136 @@
+{
+  "labels": [
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "blurb": "Magic, imagined worlds, mythic quests and the supernatural.",
+      "source_genres": [
+        "Fantasy",
+        "High fantasy",
+        "Dark fantasy",
+        "Urban fantasy",
+        "Comic fantasy",
+        "Contemporary fantasy",
+        "Heroic fantasy",
+        "Historical fantasy",
+        "Juvenile fantasy",
+        "Low fantasy",
+        "Fairytale fantasy",
+        "Sword and sorcery",
+        "Fantasy of manners",
+        "Science fantasy",
+        "Bangsian fantasy"
+      ],
+      "count": 235
+    },
+    {
+      "id": "science_fiction",
+      "name": "Science fiction",
+      "blurb": "Futures, technology, space and speculative science.",
+      "source_genres": [
+        "Science Fiction",
+        "Hard science fiction",
+        "Soft science fiction",
+        "Military science fiction",
+        "Space opera",
+        "Cyberpunk",
+        "Postcyberpunk",
+        "Biopunk",
+        "Scientific romance",
+        "Feminist science fiction",
+        "Comic science fiction",
+        "Science fantasy",
+        "Steampunk"
+      ],
+      "count": 249
+    },
+    {
+      "id": "romance",
+      "name": "Romance",
+      "blurb": "Love, courtship and emotionally driven relationships.",
+      "source_genres": [
+        "Romance novel",
+        "Paranormal romance",
+        "Historical romance",
+        "Regency romance",
+        "Romantic comedy",
+        "Colonial United States romance",
+        "Georgian romance"
+      ],
+      "count": 114
+    },
+    {
+      "id": "mystery_crime",
+      "name": "Mystery & crime",
+      "blurb": "Detection, secrets, investigation and criminal worlds.",
+      "source_genres": [
+        "Mystery",
+        "Crime Fiction",
+        "Detective fiction",
+        "Whodunit",
+        "Cozy",
+        "Hardboiled",
+        "Police procedural",
+        "Locked room mystery"
+      ],
+      "count": 146
+    },
+    {
+      "id": "horror",
+      "name": "Horror",
+      "blurb": "Dread, monsters, gothic atmosphere and the uncanny.",
+      "source_genres": [
+        "Horror",
+        "Gothic fiction",
+        "Ghost story",
+        "Vampire fiction",
+        "Supernatural",
+        "Zombie",
+        "Zombies in popular culture",
+        "American Gothic Fiction"
+      ],
+      "count": 121
+    },
+    {
+      "id": "historical",
+      "name": "Historical",
+      "blurb": "Stories anchored in a specific past era or real events.",
+      "source_genres": [
+        "Historical novel",
+        "Historical fiction",
+        "Alternate history",
+        "Historical fantasy",
+        "Historical romance"
+      ],
+      "count": 142
+    },
+    {
+      "id": "dystopian",
+      "name": "Dystopian",
+      "blurb": "Oppressive societies, collapse and survival after the end.",
+      "source_genres": [
+        "Dystopia",
+        "Utopian and dystopian fiction",
+        "Apocalyptic and post-apocalyptic fiction",
+        "Post-holocaust"
+      ],
+      "count": 94
+    },
+    {
+      "id": "adventure",
+      "name": "Adventure",
+      "blurb": "Journeys, danger, exploration and physical stakes.",
+      "source_genres": [
+        "Adventure novel",
+        "Adventure",
+        "Sea story",
+        "Naval adventure",
+        "Lost World",
+        "Robinsonade",
+        "Picaresque novel"
+      ],
+      "count": 105
+    }
+  ],
+  "note": "Labels are derived from Freebase genres in the CMU Book Summary Dataset. They describe genre-level DNA, not fine-grained themes such as 'found family'. See docs/label-audit.md."
+}

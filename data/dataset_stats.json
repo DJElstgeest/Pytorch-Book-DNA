@@ -1,0 +1,67 @@
+{
+  "dataset": "CMU Book Summary Dataset",
+  "license": "Creative Commons Attribution-ShareAlike (Wikipedia text)",
+  "raw_rows": 13345,
+  "books": 857,
+  "labelled_books": 767,
+  "unlabelled_books": 90,
+  "featured_books": 121,
+  "avg_labels_per_book": 1.407,
+  "label_counts": {
+    "adventure": 105,
+    "fantasy": 235,
+    "dystopian": 94,
+    "horror": 121,
+    "mystery_crime": 146,
+    "science_fiction": 249,
+    "historical": 142,
+    "romance": 114
+  },
+  "splits": {
+    "train": {
+      "books": 610,
+      "label_counts": {
+        "fantasy": 165,
+        "adventure": 74,
+        "horror": 85,
+        "mystery_crime": 102,
+        "science_fiction": 175,
+        "dystopian": 66,
+        "historical": 100,
+        "romance": 80
+      }
+    },
+    "val": {
+      "books": 121,
+      "label_counts": {
+        "adventure": 16,
+        "dystopian": 14,
+        "historical": 21,
+        "romance": 17,
+        "fantasy": 35,
+        "science_fiction": 37,
+        "mystery_crime": 22,
+        "horror": 18
+      }
+    },
+    "test": {
+      "books": 126,
+      "label_counts": {
+        "mystery_crime": 22,
+        "romance": 17,
+        "science_fiction": 37,
+        "historical": 21,
+        "fantasy": 35,
+        "horror": 18,
+        "adventure": 15,
+        "dystopian": 14
+      }
+    }
+  },
+  "description_words": {
+    "median": 187,
+    "p90": 207,
+    "max": 231
+  },
+  "max_description_chars": 1200
+}
