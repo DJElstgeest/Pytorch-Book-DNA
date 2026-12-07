@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Raw and intermediate data are reproducible from the public dataset.
+# The prepared catalogue, labels and deployment artifacts are committed.
+data/raw/
+data/processed/
+
+# Training checkpoints are reproducible; only the deployment checkpoint ships.
+models/runs/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local tooling and OS noise
+.tools/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
