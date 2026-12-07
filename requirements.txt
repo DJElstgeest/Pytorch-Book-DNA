@@ -1,0 +1,20 @@
+# Runtime dependencies for the ML pipeline, API and evaluation scripts.
+# The model is intentionally small enough to train on CPU.
+#
+# Install the CPU build of PyTorch first if you do not have CUDA:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+
+fastapi==0.165.2
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+torch==2.15.0
+sentence-transformers==6.3.0
